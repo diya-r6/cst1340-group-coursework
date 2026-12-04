@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- link to the DTD that defines the structure of this file -->
+<!DOCTYPE bookshop SYSTEM "books.dtd">
+<!-- link to the XSL stylesheet that turns this data into a table -->
+<?xml-stylesheet type="text/xsl" href="books.xsl"?>
+
+<!-- books.xml - list of books sold at Le Dodo Bookshop -->
+<bookshop name="Le Dodo Bookshop" location="Port Louis, Mauritius">
+
+    <book id="b01" instock="yes">
+        <title>Paul et Virginie</title>
+        <author>Bernardin de Saint-Pierre</author>
+        <genre>French Novels</genre>
+        <language>French</language>
+        <year>1788</year>
+        <price currency="Rs">350</price>
+    </book>
+
+    <book id="b02" instock="yes">
+        <title>The Last Brother</title>
+        <author>Nathacha Appanah</author>
+        <genre>Mauritian Literature</genre>
+        <language>English</language>
+        <year>2010</year>
+        <price currency="Rs">650</price>
+    </book>
+
+    <book id="b03" instock="yes">
+        <title>Eve de ses décombres</title>
+        <author>Ananda Devi</author>
+        <genre>Mauritian Literature</genre>
+        <language>French</language>
+        <year>2006</year>
+        <price currency="Rs">590</price>
+    </book>
+
+    <book id="b04" instock="no">
+        <title>The Rape of Sita</title>
+        <author>Lindsey Collen</author>
+        <genre>Fiction</genre>
+        <language>English</language>
+        <year>1993</year>
+        <price currency="Rs">550</price>
+    </book>
+
+    <book id="b05" instock="yes">
+        <title>Toufann</title>
+        <author>Dev Virahsawmy</author>
+        <genre>Books in Kreol Morisien</genre>
+        <language>Kreol Morisien</language>
+        <year>1991</year>
+        <price currency="Rs">300</price>
+    </book>
+
+    <book id="b06" instock="yes">
+        <title>Le Silence des Chagos</title>
+        <author>Shenaz Patel</author>
+        <genre>History of Mauritius and the Indian Ocean</genre>
+        <language>French</language>
+        <year>2005</year>
+        <price currency="Rs">520</price>
+    </book>
+
+    <book id="b07" instock="yes">
+        <title>Lal Pasina</title>
+        <author>Abhimanyu Unnuth</author>
+        <genre>Mauritian Literature</genre>
+        <language>Hindi</language>
+        <year>1977</year>
+        <price currency="Rs">400</price>
+    </book>
+
+    <book id="b08" instock="no">
+        <title>Sens-Plastique</title>
+        <author>Malcolm de Chazal</author>
+        <genre>French Novels</genre>
+        <language>French</language>
+        <year>1948</year>
+        <price currency="Rs">480</price>
+    </book>
+
+    <book id="b09" instock="yes">
+        <title>Cale d'étoiles - Coolitude</title>
+        <author>Khal Torabully</author>
+        <genre>History of Mauritius and the Indian Ocean</genre>
+        <language>French</language>
+        <year>1992</year>
+        <price currency="Rs">450</price>
+    </book>
+
+</bookshop>

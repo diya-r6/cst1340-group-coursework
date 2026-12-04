@@ -1,0 +1,28 @@
+<!-- books.dtd - Document Type Definition for the Le Dodo Bookshop book list -->
+<!-- It describes which elements and attributes are allowed in books.xml -->
+
+<!-- the root element contains one or more books -->
+<!ELEMENT bookshop (book+)>
+<!ATTLIST bookshop
+    name     CDATA #REQUIRED
+    location CDATA #REQUIRED>
+
+<!-- each book must have these child elements in this order -->
+<!ELEMENT book (title, author, genre, language, year, price)>
+
+<!-- every book has a unique id and a stock status (only "yes" or "no" allowed) -->
+<!ATTLIST book
+    id      ID       #REQUIRED
+    instock (yes|no) "yes">
+
+<!-- text-only elements -->
+<!ELEMENT title    (#PCDATA)>
+<!ELEMENT author   (#PCDATA)>
+<!ELEMENT genre    (#PCDATA)>
+<!ELEMENT language (#PCDATA)>
+<!ELEMENT year     (#PCDATA)>
+<!ELEMENT price    (#PCDATA)>
+
+<!-- prices are in Mauritian Rupees by default -->
+<!ATTLIST price
+    currency CDATA "Rs">

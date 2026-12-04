@@ -1,0 +1,123 @@
+/* style.css - shared stylesheet for index.html and books.xml (via books.xsl) */
+/* Colours inspired by Mauritius: sandy beaches, lagoon blue and the red/yellow/green of the flag */
+
+/* whole page */
+body {
+    background-color: #fdf3dc; /* sandy beige */
+    color: #333333;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* header at the top of each page */
+header {
+    background-color: #0077b6; /* lagoon blue */
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 6px solid #ffd500; /* yellow stripe */
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+/* navigation links */
+nav a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+nav a:hover {
+    color: #ffd500;
+    text-decoration: underline;
+}
+
+/* main content area */
+main {
+    width: 80%;
+    margin: 20px auto;
+}
+
+/* each section looks like a white card */
+section {
+    background-color: white;
+    padding: 15px 25px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border-left: 6px solid #00a551; /* green, like the flag */
+}
+
+h2 {
+    color: #ea2839; /* red, like the flag */
+}
+
+/* genre list */
+ul li {
+    padding: 4px 0;
+}
+
+/* tables (opening times and book list) */
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+caption {
+    font-weight: bold;
+    padding: 8px;
+}
+
+th, td {
+    border: 1px solid #cccccc;
+    padding: 8px 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #0077b6;
+    color: white;
+}
+
+/* stripe every other row */
+tbody tr:nth-child(even) {
+    background-color: #e8f4fa;
+}
+
+tbody tr:hover {
+    background-color: #fff3b0;
+}
+
+/* stock status in the book table */
+.instock {
+    color: #00a551;
+    font-weight: bold;
+}
+
+.outofstock {
+    color: #ea2839;
+    font-weight: bold;
+}
+
+/* links in the page content */
+main a {
+    color: #0077b6;
+}
+
+/* contact details */
+address {
+    font-style: normal;
+    line-height: 1.6;
+}
+
+/* footer at the bottom */
+footer {
+    background-color: #333333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
