@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- books.xsl - transforms books.xml into an HTML page with a table -->
+
 <xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
 
     <xsl:output method="html" encoding="UTF-8"/>
 
-    <!-- match the root of the XML document -->
+  
     <xsl:template match="/">
         <html lang="en">
         <head>
@@ -20,7 +20,7 @@
                 <h1><xsl:value-of select="bookshop/@name"/></h1>
                 <p>Our Books - <xsl:value-of select="bookshop/@location"/></p>
                 <nav>
-                    <!-- link back to the main HTML page -->
+                 
                     <a href="index.html">Home</a> |
                     <a href="books.xml">Our Books</a>
                 </nav>
@@ -45,7 +45,7 @@
                             </tr>
                         </thead>
                         <tbody>
-                            <!-- loop through every book, sorted by title -->
+                            <!-- go through every book, sorted by title -->
                             <xsl:for-each select="bookshop/book">
                                 <xsl:sort select="title"/>
                                 <tr>
@@ -59,7 +59,7 @@
                                         <xsl:text> </xsl:text>
                                         <xsl:value-of select="price"/>
                                     </td>
-                                    <!-- show a different message depending on the instock attribute -->
+                             
                                     <xsl:choose>
                                         <xsl:when test="@instock = 'yes'">
                                             <td class="instock">Yes</td>
