@@ -1,10 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- link to the DTD that defines the structure of this file -->
 <!DOCTYPE bookshop SYSTEM "books.dtd">
-<!-- link to the XSL stylesheet that turns this data into a table -->
 <?xml-stylesheet type="text/xsl" href="books.xsl"?>
 
-<!-- books.xml - list of books sold at Le Dodo Bookshop -->
 <bookshop name="Le Dodo Bookshop" location="Port Louis, Mauritius">
 
     <book id="b01" instock="yes">
@@ -87,5 +84,17 @@
         <year>1992</year>
         <price currency="Rs">450</price>
     </book>
+
+    <book id="b10" instock="yes">
+        <title> The Diary of a Wimpy Kid Fight or Flight</title>
+        <author>Jeff Kinney</author>
+        <genre>Comedy</genre>
+        <language>English</language>
+        <year>2026</year>
+        <price currency="Rs">800</price>
+    </book>
+
+
+    
 
 </bookshop>
