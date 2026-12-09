@@ -1,0 +1,434 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop &amp; Catalogue - Le Dodo Bookshop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="caudan-page">
+
+    <header class="site-header">
+        <div class="header-inner">
+            <div class="brand-group">
+                <img src="images/logo.jpeg" alt="Le Dodo Bookshop Logo" class="site-logo">
+                <div>
+                    <h1>Le Dodo Bookshop</h1>
+                    <p class="tagline">Mauritian Books Storefront &amp; Catalogue</p>
+                </div>
+            </div>
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="shop.html" class="active">Shop</a>
+                <a href="books.xml">Books Table</a>
+                <a href="account.html">Account</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="book-page-card" id="filter-guide">
+            <h2>Browse by Category &amp; Language</h2>
+            <p>
+                Jump through the different genres that we offer
+            </p>
+            <div class="filter-links">
+                <a href="#all-books" class="btn-secondary">All Books (18)</a>
+                <a href="#sec-literature" class="btn-secondary">Mauritian Literature &amp; Novels</a>
+                <a href="#sec-history" class="btn-secondary">History &amp; Indian Ocean</a>
+                <a href="#sec-kreol-cookbooks" class="btn-secondary">Culture, Language &amp; Reference</a>
+                <a href="#order-form-section" class="btn-primary">Order a Book</a>
+            </div>
+        </section>
+
+        <section class="book-page-card" id="all-books">
+            <h2>Complete Mauritian Book Storefront</h2>
+
+            <h3 id="sec-literature">Mauritian Literature, Fiction &amp; French Novels</h3>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Cover</th>
+                            <th>Title</th>
+                            <th>Author</th>
+                            <th>Publisher</th>
+                            <th>Genre</th>
+                            <th>Language</th>
+                            <th>Year</th>
+                            <th>Price</th>
+                            <th>Stock</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><img src="images/cover-b01.jpeg" alt="Paul et Virginie cover" class="table-thumb"></td>
+                            <td><strong>Paul et Virginie</strong></td>
+                            <td>Bernardin de Saint-Pierre</td>
+                            <td>Gallimard</td>
+                            <td>French Novels</td>
+                            <td>French</td>
+                            <td>1788</td>
+                            <td>Rs 350</td>
+                            <td class="instock">In Stock</td>
+                        </tr>
+                        <tr>
+                            <td><img src="images/cover-b02.jpeg" alt="The Last Brother cover" class="table-thumb"></td>
+                            <td><strong>The Last Brother</strong></td>
+                            <td>Nathacha Appanah</td>
+                            <td>Graywolf Press</td>
+                            <td>Mauritian Literature</td>
+                            <td>English</td>
+                            <td>2010</td>
+                            <td>Rs 650</td>
+                            <td class="instock">In Stock</td>
+                        </tr>
+                        <tr>
+                            <td><img src="images/cover-b03.jpeg" alt="Eve de ses décombres cover" class="table-thumb">
+                            </td>
+                            <td><strong>Eve de ses décombres</strong></td>
+                            <td>Ananda Devi</td>
+                            <td>Gallimard</td>
+                            <td>Mauritian Literature</td>
+                            <td>French</td>
+                            <td>2006</td>
+                            <td>Rs 590</td>
+                            <td class="instock">In Stock</td>
+                        </tr>
+                        <tr>
+                            <td><img src="images/cover-b04.jpeg" alt="The Rape of Sita cover" class="table-thumb"></td>
+                            <td><strong>The Rape of Sita</strong></td>
+                            <td>Lindsey Collen</td>
+                            <td>Ledikasyon pu Travayer</td>
+                            <td>Fiction</td>
+                            <td>English</td>
+                            <td>1993</td>
+                            <td>Rs 550</td>
+                            <td class="outofstock">Sold Out</td>
+                        </tr>
+                        <tr>
+                            <td><img src="images/cover-b07.jpeg" alt="Lal Pasina cover" class="table-thumb"></td>
+                            <td><strong>Lal Pasina</strong></td>
+                            <td>Abhimanyu Unnuth</td>
+                            <td>Rajkamal Prakashan</td>
+                            <td>Mauritian Literature</td>
+                            <td>Hindi</td>
+                            <td>1977</td>
+                            <td>Rs 400</td>
+                            <td class="instock">In Stock</td>
+                        </tr>
+                        <tr>
+                            <td><img src="images/cover-b08.jpeg" alt="Sens-Plastique cover" class="table-thumb"></td>
+                            <td><strong>Sens-Plastique</strong></td>
+                            <td>Malcolm de Chazal</td>
+                            <td>Gallimard</td>
+                            <td>French Novels</td>
+                            <td>French</td>
+                            <td>1948</td>
+                            <td>Rs 480</td>
+                            <td class="outofstock">Sold Out</td>
+                        </tr>
+                        <tr>
+                            <td><img src="images/cover-b14.jpeg" alt="The Island of Dr. Moreau cover"
+                                    class="table-thumb"></td>
+                            <td><strong>The Island of Dr. Moreau</strong></td>
+                            <td>H. G. Wells</td>
+                            <td>Penguin Classics</td>
+                            <td>Fiction</td>
+                            <td>English</td>
+                            <td>1896</td>
+                            <td>Rs 420</td>
+                            <td class="instock">In Stock</td>
+                        </tr>
+                        <tr>
+                            <td><img src="images/cover-b16.jpeg" alt="Mamzelle Nitouche cover" class="table-thumb"></td>
+                            <td><strong>Mamzelle Nitouche &amp; Other Port Louis Tales</strong></td>
+                            <td>Marie-Thérèse Humbert</td>
+                            <td>Éditions de l'Océan Indien</td>
+                            <td>Mauritian Literature</td>
+                            <td>French</td>
+                            <td>1979</td>
+                            <td>Rs 490</td>
+                            <td class="instock">In Stock</td>
+                        </tr>
+                        <tr>
+                            <td><img src="images/cover-b18.jpeg" alt="L'Île aux fous cover" class="table-thumb"></td>
+                            <td><strong>L'Île aux fous</strong></td>
+                            <td>Jean-Marie Gustave Le Clézio</td>
+                            <td>Gallimard</td>
+                            <td>French Novels</td>
+                            <td>French</td>
+                            <td>1985</td>
+                            <td>Rs 510</td>
+                            <td class="outofstock">Sold Out</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="9"><strong>Section Total:</strong> 9 titles (6 in stock, 3 sold out)</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+
+            <h3 id="sec-history">History of Mauritius and the Indian Ocean</h3>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Cover</th>
+                            <th>Title</th>
+                            <th>Author</th>
+                            <th>Publisher</th>
+                            <th>Genre</th>
+                            <th>Language</th>
+                            <th>Year</th>
+                            <th>Price</th>
+                            <th>Stock</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><img src="images/cover-b06.jpeg" alt="Le Silence des Chagos cover" class="table-thumb">
+                            </td>
+                            <td><strong>Le Silence des Chagos</strong></td>
+                            <td>Shenaz Patel</td>
+                            <td>Éditions de l'Olivier</td>
+                            <td>History of Mauritius and the Indian Ocean</td>
+                            <td>French</td>
+                            <td>2005</td>
+                            <td>Rs 520</td>
+                            <td class="instock">In Stock</td>
+                        </tr>
+                        <tr>
+                            <td><img src="images/cover-b09.jpeg" alt="Cale d'étoiles cover" class="table-thumb"></td>
+                            <td><strong>Cale d'étoiles - Coolitude</strong></td>
+                            <td>Khal Torabully</td>
+                            <td>Azalée Éditions</td>
+                            <td>History of Mauritius and the Indian Ocean</td>
+                            <td>French</td>
+                            <td>1992</td>
+                            <td>Rs 450</td>
+                            <td class="instock">In Stock</td>
+                        </tr>
+                        <tr>
+                            <td><img src="images/cover-b11.jpeg" alt="A History of Mauritius cover" class="table-thumb">
+                            </td>
+                            <td><strong>A History of Mauritius</strong></td>
+                            <td>Matthew Smith</td>
+                            <td>Cambridge University Press</td>
+                            <td>History of Mauritius and the Indian Ocean</td>
+                            <td>English</td>
+                            <td>2015</td>
+                            <td>Rs 950</td>
+                            <td class="instock">In Stock</td>
+                        </tr>
+                        <tr>
+                            <td><img src="images/cover-b12.jpeg" alt="The Dodo: Extinction and Resurrection cover"
+                                    class="table-thumb"></td>
+                            <td><strong>The Dodo: Extinction and Resurrection</strong></td>
+                            <td>Julian P. Hume</td>
+                            <td>Yale University Press</td>
+                            <td>History of Mauritius and the Indian Ocean</td>
+                            <td>English</td>
+                            <td>2022</td>
+                            <td>Rs 1250</td>
+                            <td class="instock">In Stock</td>
+                        </tr>
+                        <tr>
+                            <td><img src="images/cover-b15.jpeg" alt="Sea of Poppies cover" class="table-thumb"></td>
+                            <td><strong>Sea of Poppies</strong></td>
+                            <td>Amitav Ghosh</td>
+                            <td>Farrar, Straus and Giroux</td>
+                            <td>History of Mauritius and the Indian Ocean</td>
+                            <td>English</td>
+                            <td>2008</td>
+                            <td>Rs 720</td>
+                            <td class="instock">In Stock</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="9"><strong>Section Total:</strong> 5 titles (all in stock)</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+
+            <h3 id="sec-kreol-cookbooks">Culture, Language &amp; Reference</h3>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Cover</th>
+                            <th>Title</th>
+                            <th>Author</th>
+                            <th>Publisher</th>
+                            <th>Genre</th>
+                            <th>Language</th>
+                            <th>Year</th>
+                            <th>Price</th>
+                            <th>Stock</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><img src="images/cover-b05.jpeg" alt="Toufann cover" class="table-thumb"></td>
+                            <td><strong>Toufann</strong></td>
+                            <td>Dev Virahsawmy</td>
+                            <td>Bukie Banane</td>
+                            <td>Books in Kreol Morisien</td>
+                            <td>Kreol Morisien</td>
+                            <td>1991</td>
+                            <td>Rs 300</td>
+                            <td class="instock">In Stock</td>
+                        </tr>
+                        <tr>
+                            <td><img src="images/cover-b10.jpeg" alt="Maurice: Cuisine et Traditions cover"
+                                    class="table-thumb"></td>
+                            <td><strong>Maurice: Cuisine et Traditions</strong></td>
+                            <td>Maryse de Senneville</td>
+                            <td>Vizavi Éditions</td>
+                            <td>Mauritian Cookbooks</td>
+                            <td>French</td>
+                            <td>2014</td>
+                            <td>Rs 890</td>
+                            <td class="instock">In Stock</td>
+                        </tr>
+                        <tr>
+                            <td><img src="images/cover-b13.jpeg" alt="Ti-Frer ek Gran-Frer cover" class="table-thumb">
+                            </td>
+                            <td><strong>Ti-Frer ek Gran-Frer</strong></td>
+                            <td>Dev Virahsawmy</td>
+                            <td>Ledikasyon pu Travayer</td>
+                            <td>Children's Books</td>
+                            <td>Kreol Morisien</td>
+                            <td>1984</td>
+                            <td>Rs 280</td>
+                            <td class="instock">In Stock</td>
+                        </tr>
+                        <tr>
+                            <td><img src="images/cover-b17.jpeg" alt="Mauritian Creole Made Easy cover"
+                                    class="table-thumb"></td>
+                            <td><strong>Mauritian Creole Made Easy</strong></td>
+                            <td>Kaviraj Ramano</td>
+                            <td>Mauritius Printing Specialists</td>
+                            <td>Academic and School Textbooks</td>
+                            <td>English</td>
+                            <td>2018</td>
+                            <td>Rs 540</td>
+                            <td class="instock">In Stock</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="9"><strong>Section Total:</strong> 4 titles (all in stock)</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+
+        <section class="book-page-card" id="order-form-section">
+            <h2>Place a Book Order / Basket Request</h2>
+            <p>
+                Select an in-stock book, quantity, and delivery option below.
+            </p>
+
+            <form action="coming-soon.html" method="get" class="stacked-form">
+                <div class="field">
+                    <label for="order-book">Choose a Book</label>
+                    <select id="order-book" name="Book">
+                        <optgroup label="Literature, Fiction &amp; French Novels">
+                            <option value="Paul et Virginie (Rs 350)">Paul et Virginie &mdash; Rs 350</option>
+                            <option value="The Last Brother (Rs 650)">The Last Brother &mdash; Rs 650</option>
+                            <option value="Eve de ses décombres (Rs 590)">Eve de ses décombres &mdash; Rs 590</option>
+                            <option disabled>The Rape of Sita &mdash; Rs 550 (Sold Out)</option>
+                            <option value="Lal Pasina (Rs 400)">Lal Pasina &mdash; Rs 400</option>
+                            <option disabled>Sens-Plastique &mdash; Rs 480 (Sold Out)</option>
+                            <option value="The Island of Dr. Moreau (Rs 420)">The Island of Dr. Moreau &mdash; Rs 420
+                            </option>
+                            <option value="Mamzelle Nitouche &amp; Other Port Louis Tales (Rs 490)">Mamzelle Nitouche
+                                &amp; Other Port Louis Tales &mdash; Rs 490</option>
+                            <option disabled>L'Île aux fous &mdash; Rs 510 (Sold Out)</option>
+                        </optgroup>
+                        <optgroup label="History &amp; Indian Ocean">
+                            <option value="Le Silence des Chagos (Rs 520)">Le Silence des Chagos &mdash; Rs 520</option>
+                            <option value="Cale d'étoiles - Coolitude (Rs 450)">Cale d'étoiles - Coolitude &mdash; Rs
+                                450</option>
+                            <option value="A History of Mauritius (Rs 950)">A History of Mauritius &mdash; Rs 950
+                            </option>
+                            <option value="The Dodo: Extinction and Resurrection (Rs 1250)">The Dodo: Extinction and
+                                Resurrection &mdash; Rs 1250</option>
+                            <option value="Sea of Poppies (Rs 720)">Sea of Poppies &mdash; Rs 720</option>
+                        </optgroup>
+                        <optgroup label="Culture, Language &amp; Reference">
+                            <option value="Toufann (Rs 300)">Toufann &mdash; Rs 300</option>
+                            <option value="Maurice: Cuisine et Traditions (Rs 890)">Maurice: Cuisine et Traditions
+                                &mdash; Rs 890</option>
+                            <option value="Ti-Frer ek Gran-Frer (Rs 280)">Ti-Frer ek Gran-Frer &mdash; Rs 280</option>
+                            <option value="Mauritian Creole Made Easy (Rs 540)">Mauritian Creole Made Easy &mdash; Rs
+                                540</option>
+                        </optgroup>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="order-qty">Quantity</label>
+                    <input type="number" id="order-qty" name="Quantity" min="1" max="20" value="1">
+                </div>
+
+                <div class="field">
+                    <label for="order-delivery">Delivery / Collection</label>
+                    <select id="order-delivery" name="Delivery">
+                        <option value="Caudan Waterfront Pickup (Free)">Caudan Waterfront Pickup (Free)</option>
+                        <option value="Mauritius Island Delivery (+Rs 150)">Mauritius Island Delivery (+Rs 150)</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="order-customer-name">Full Name</label>
+                    <input type="text" id="order-customer-name" name="Customer_Name" placeholder="Your full name"
+                        required>
+                </div>
+
+                <div class="field">
+                    <label for="order-customer-address">Delivery Address</label>
+                    <input type="text" id="order-customer-address" name="Delivery_Address"
+                        placeholder="Street, Town/Village, Mauritius" required>
+                </div>
+
+                <button type="submit" class="btn-primary">Submit Order Request</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div>
+                <h3>Le Dodo Bookshop</h3>
+                <p>Caudan Waterfront, Port Louis, Mauritius</p>
+                <p>CST1340 Group Coursework by Diya, Adiyen, Bhumika and Shrishti</p>
+            </div>
+            <div>
+                <h3>Connect With Us</h3>
+                <p>
+                    <a href="https://www.facebook.com/share/19uUe2dSv2/" target="_blank" rel="noopener">Facebook</a> |
+                    <a href="https://www.instagram.com/le.dodo.bookshop?knvt=MTlmcDRtdnVzbjI0Ng==" target="_blank"
+                        rel="noopener">Instagram</a> |
+                    Email: le.dodo.bookshop@gmail.com
+                </p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
+
+```
