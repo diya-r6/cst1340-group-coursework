@@ -1,25 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- books.dtd - Document Type Definition for Le Dodo Bookshop catalogue -->
 
 <!ELEMENT bookshop (book+)>
 <!ATTLIST bookshop
-    name     CDATA #REQUIRED
-    location CDATA #REQUIRED>
+    xmlns:xsi                     CDATA #IMPLIED
+    xsi:noNamespaceSchemaLocation CDATA #IMPLIED
+    name                          CDATA #REQUIRED
+    location                      CDATA #REQUIRED
+    tagline                       CDATA #IMPLIED>
 
-<!-- each book must have these child elements in this order -->
-<!ELEMENT book (title, author, genre, language, year, price)>
+<!-- Each book must contain these child elements in this exact order -->
+<!ELEMENT book (cover, title, author, publisher, genre, language, year, price)>
 
-<!-- every book has a unique id and a stock status (only "yes" or "no" allowed) -->
 <!ATTLIST book
-    id      ID       #REQUIRED
-    instock (yes|no) "yes">
+    id      ID                                #REQUIRED
+    instock (yes|no)                          "yes"
+    format  (Paperback|Hardcover|Illustrated) "Paperback">
 
-<!-- text-only elements -->
-<!ELEMENT title    (#PCDATA)>
-<!ELEMENT author   (#PCDATA)>
-<!ELEMENT genre    (#PCDATA)>
-<!ELEMENT language (#PCDATA)>
-<!ELEMENT year     (#PCDATA)>
-<!ELEMENT price    (#PCDATA)>
-
+<!ELEMENT cover     (#PCDATA)>
+<!ELEMENT title     (#PCDATA)>
+<!ELEMENT author    (#PCDATA)>
+<!ELEMENT publisher (#PCDATA)>
+<!ELEMENT genre     (#PCDATA)>
+<!ELEMENT language  (#PCDATA)>
+<!ELEMENT year      (#PCDATA)>
+<!ELEMENT price     (#PCDATA)>
 
 <!ATTLIST price
     currency CDATA "Rs">
