@@ -5,50 +5,114 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Le Dodo Bookshop - Home</title>
-
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body class="caudan-page">
 
-    <!-- header section with the shop name -->
-    <header>
-        <h1>Le Dodo Bookshop</h1>
-        <p>Bienvenue! Welcome to the friendliest bookshop in Port Louis</p>
-        <nav>
-            <a href="index.html">Home</a> |
-
-            <a href="books.xml">Our Books</a>
-        </nav>
+    <header class="site-header">
+        <div class="header-inner">
+            <div class="brand-group">
+                <img src="images/logo.jpeg" alt="Le Dodo Bookshop Logo" class="site-logo">
+                <div>
+                    <h1>Le Dodo Bookshop</h1>
+                    <p class="tagline">Mauritius-Only Bookshop &mdash; Every Language, Every Publisher</p>
+                </div>
+            </div>
+            <nav class="main-nav">
+                <a href="index.html" class="active">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="books.xml">Books Table</a>
+                <a href="account.html">Account</a>
+            </nav>
+        </div>
     </header>
 
-    <main>
+    <section class="hero-banner">
+        <div class="hero-overlay">
+            <img src="images/hero-caudan-books.jpeg" alt="Caudan Waterfront and Mauritian books illustration"
+                class="hero-feature-img">
+            <div class="hero-copy">
+                <h2>Books On &amp; About Mauritius</h2>
+                <p>
+                    Inspired by the welcoming storefront layout of Port Louis bookshops, Le Dodo Bookshop
+                    focuses exclusively on books about Mauritius&mdash;in English, French, Kreol Morisien,
+                    Hindi, and other languages, from local and international publishers.
+                </p>
+                <div class="hero-actions">
+                    <a href="shop.html" class="btn-primary">Explore Shop &amp; Catalogue</a>
+                    <a href="books.xml" class="btn-secondary">Open Books Table</a>
+                </div>
+            </div>
+        </div>
+    </section>
 
-        <!-- intro para about the bookshop -->
-        <section id="about">
-            <h2>About Us</h2>
-            <p>
-                Welcome to Le Dodo Bookshop! Named after our island's most famous bird,
-                we are a small independent bookshop in Port Louis, just a
-                short walk from the Caudan Waterfront. We sell books in English, French
-                and Kreol Morisien, and we are proud to support local Mauritian writers.
-            </p>
-            <p>
-                Every Saturday morning we host storytime for children, and once a month
-                we hold a book club over a cup of Bois Cheri vanilla tea. Our friendly
-                staff are always happy to help you find your next favourite read.
-            </p>
+    <main class="container">
+
+        <section class="perks-strip">
+            <div class="perk-item">
+                <h3>100% Mauritian Focus</h3>
+                <p>Every book explores Mauritius&mdash;its stories, history, cuisine, culture, and people.</p>
+            </div>
+            <div class="perk-item">
+                <h3>All Languages &amp; Origins</h3>
+                <p>Books from local Mauritian presses and overseas publishers in multiple languages.</p>
+            </div>
+            <div class="perk-item">
+                <h3>Caudan Waterfront</h3>
+                <p>Visit us in Port Louis or browse our shop catalogue online.</p>
+            </div>
         </section>
 
-        <!-- list of genres sold -->
-        <section id="genres">
-            <h2>Our Main Genres</h2>
-            <ul>
+        <section class="book-page-card" id="featured">
+            <div class="section-head">
+                <h2>Featured Mauritian Books</h2>
+                <a href="shop.html" class="text-link">View full shop list &rarr;</a>
+            </div>
+            <div class="book-grid">
+                <article class="book-card">
+                    <img src="images/cover-b02.jpeg" alt="The Last Brother book cover" class="book-thumb">
+                    <h3>The Last Brother</h3>
+                    <p class="book-meta">Nathacha Appanah &bull; English &bull; 2010</p>
+                    <p class="book-price">Rs 650 <span class="badge-stock">In Stock</span></p>
+                </article>
+                <article class="book-card">
+                    <img src="images/cover-b03.jpeg" alt="Eve de ses décombres book cover" class="book-thumb">
+                    <h3>Eve de ses décombres</h3>
+                    <p class="book-meta">Ananda Devi &bull; French &bull; 2006</p>
+                    <p class="book-price">Rs 590 <span class="badge-stock">In Stock</span></p>
+                </article>
+                <article class="book-card">
+                    <img src="images/cover-b05.jpeg" alt="Toufann book cover" class="book-thumb">
+                    <h3>Toufann</h3>
+                    <p class="book-meta">Dev Virahsawmy &bull; Kreol Morisien &bull; 1991</p>
+                    <p class="book-price">Rs 300 <span class="badge-stock">In Stock</span></p>
+                </article>
+                <article class="book-card">
+                    <img src="images/cover-b12.jpeg" alt="The Dodo: Extinction and Resurrection book cover"
+                        class="book-thumb">
+                    <h3>The Dodo: Extinction and Resurrection</h3>
+                    <p class="book-meta">Julian P. Hume &bull; English &bull; 2022</p>
+                    <p class="book-price">Rs 1250 <span class="badge-stock">In Stock</span></p>
+                </article>
+            </div>
+        </section>
+
+        <section class="book-page-card" id="about">
+            <h2>About Le Dodo Bookshop</h2>
+            <p>
+                Set beside Caudan Waterfront in Port Louis, Le Dodo Bookshop is dedicated solely to books
+                on and about Mauritius. From classic novels and Indian Ocean history to Kreol Morisien works,
+                cookbooks, children's books, and school textbooks, we bring together titles from across the
+                world that tell the story of Mauritius.
+            </p>
+
+            <h3>Main Genres</h3>
+            <ul class="genre-list">
                 <li>Mauritian Literature</li>
                 <li>Books in Kreol Morisien</li>
                 <li>French Novels</li>
                 <li>Fiction</li>
-                <li>Mystery and Thriller</li>
                 <li>History of Mauritius and the Indian Ocean</li>
                 <li>Mauritian Cookbooks</li>
                 <li>Children's Books</li>
@@ -56,11 +120,10 @@
             </ul>
         </section>
 
-        <!-- table opening times -->
-        <section id="opening-times">
-            <h2>Opening Times</h2>
-            <table border="1">
-                <caption>Weekly Opening Hours</caption>
+        <section class="book-page-card" id="visit">
+            <h2>Opening Times &amp; Contact</h2>
+            <table>
+                <caption>Weekly Opening Hours &mdash; Caudan Waterfront, Port Louis</caption>
                 <thead>
                     <tr>
                         <th>Day</th>
@@ -71,68 +134,84 @@
                 <tbody>
                     <tr>
                         <td>Monday</td>
-                        <td>8:30 AM</td>
-                        <td>5:30 PM</td>
-                    </tr>
-                    <tr>
-                        <td>Tuesday</td>
-                        <td>8:30 AM</td>
-                        <td>5:30 PM</td>
-                    </tr>
-                    <tr>
-                        <td>Wednesday</td>
-                        <td>8:30 AM</td>
-                        <td>5:30 PM</td>
-                    </tr>
-                    <tr>
-                        <td>Thursday</td>
-                        <td>8:30 AM</td>
-                        <td>5:30 PM</td>
-                    </tr>
-                    <tr>
-                        <td>Friday</td>
-                        <td>8:30 AM</td>
+                        <td>9:30 AM</td>
                         <td>6:00 PM</td>
                     </tr>
                     <tr>
+                        <td>Tuesday</td>
+                        <td>9:30 AM</td>
+                        <td>6:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Wednesday</td>
+                        <td>9:30 AM</td>
+                        <td>6:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Thursday</td>
+                        <td>9:30 AM</td>
+                        <td>6:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Friday</td>
+                        <td>9:30 AM</td>
+                        <td>7:00 PM</td>
+                    </tr>
+                    <tr>
                         <td>Saturday</td>
-                        <td>9:00 AM</td>
-                        <td>1:00 PM</td>
+                        <td>9:30 AM</td>
+                        <td>5:00 PM</td>
                     </tr>
                     <tr>
                         <td>Sunday and Public Holidays</td>
-                        <td colspan="2">Closed</td>
+                        <td colspan="2">10:00 AM &ndash; 3:00 PM</td>
                     </tr>
                 </tbody>
             </table>
+
+            <div class="contact-box">
+                <h3>Contact &amp; Social Media</h3>
+                <address>
+                    Le Dodo Bookshop<br>
+                    Caudan Waterfront, Port Louis, Mauritius<br>
+                    Phone: +230 212 3456<br>
+                    Email: le.dodo.bookshop@gmail.com
+                </address>
+                <p class="social-links">
+                    <a href="https://www.facebook.com/share/19uUe2dSv2/" target="_blank" rel="noopener">Facebook</a>
+                    &bull;
+                    <a href="https://www.instagram.com/le.dodo.bookshop?knvt=MTlmcDRtdnVzbjI0Ng==" target="_blank"
+                        rel="noopener">Instagram</a> &bull;
+                    Email: le.dodo.bookshop@gmail.com
+                </p>
+            </div>
         </section>
-
-        <!-- contact details and address -->
-        <section id="contact">
-            <h2>Contact Us</h2>
-            <address>
-                Le Dodo Bookshop<br>
-                24 Rue Royale<br>
-                Port Louis<br>
-                Mauritius<br>
-                <br>
-                Phone: +230 212 3456<br>
-                Email: <a href="mailto:info@ledodobooks.mu">info@ledodobooks.mu</a>
-            </address>
-        </section>
-
-
-        <p>
-            Want to see what we have in stock?
-            <a href="books.xml">Click here to view our book list</a>.
-        </p>
 
     </main>
 
-
-    <footer>
-        <p>&copy; 2026 Le Dodo Bookshop, Port Louis, Mauritius</p>
-        <p>CST1340 Group Coursework by Diya, Adiyen, Bhumika and Shrishti</p>
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div>
+                <h3>Le Dodo Bookshop</h3>
+                <p>&copy; 2026 Le Dodo Bookshop, Port Louis, Mauritius</p>
+                <p>CST1340 Group Coursework by Diya, Adiyen, Bhumika and Shrishti</p>
+            </div>
+            <div>
+                <h3>Pages &amp; Socials</h3>
+                <p>
+                    <a href="index.html">Home</a> |
+                    <a href="shop.html">Shop</a> |
+                    <a href="books.xml">Books Table</a> |
+                    <a href="account.html">Account</a>
+                </p>
+                <p>
+                    <a href="https://www.facebook.com/share/19uUe2dSv2/" target="_blank" rel="noopener">Facebook</a> |
+                    <a href="https://www.instagram.com/le.dodo.bookshop?knvt=MTlmcDRtdnVzbjI0Ng==" target="_blank"
+                        rel="noopener">Instagram</a> |
+                    Email: le.dodo.bookshop@gmail.com
+                </p>
+            </div>
+        </div>
     </footer>
 
 </body>
