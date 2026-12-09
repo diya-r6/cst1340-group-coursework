@@ -2,99 +2,208 @@
 <!DOCTYPE bookshop SYSTEM "books.dtd">
 <?xml-stylesheet type="text/xsl" href="books.xsl"?>
 
-<bookshop name="Le Dodo Bookshop" location="Port Louis, Mauritius">
+<bookshop xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:noNamespaceSchemaLocation="books.xsd"
+          name="Le Dodo Bookshop"
+          location="Caudan Waterfront, Port Louis, Mauritius"
+          tagline="Stories, History &amp; Voices of Mauritius">
 
-    <book id="b01" instock="yes">
+    <book id="b01" instock="yes" format="Paperback">
+        <cover>images/cover-b01.jpeg</cover>
         <title>Paul et Virginie</title>
         <author>Bernardin de Saint-Pierre</author>
+        <publisher>Gallimard</publisher>
         <genre>French Novels</genre>
         <language>French</language>
         <year>1788</year>
         <price currency="Rs">350</price>
     </book>
 
-    <book id="b02" instock="yes">
+    <book id="b02" instock="yes" format="Paperback">
+        <cover>images/cover-b02.jpeg</cover>
         <title>The Last Brother</title>
         <author>Nathacha Appanah</author>
+        <publisher>Graywolf Press</publisher>
         <genre>Mauritian Literature</genre>
         <language>English</language>
         <year>2010</year>
         <price currency="Rs">650</price>
     </book>
 
-    <book id="b03" instock="yes">
+    <book id="b03" instock="yes" format="Paperback">
+        <cover>images/cover-b03.jpeg</cover>
         <title>Eve de ses décombres</title>
         <author>Ananda Devi</author>
+        <publisher>Gallimard</publisher>
         <genre>Mauritian Literature</genre>
         <language>French</language>
         <year>2006</year>
         <price currency="Rs">590</price>
     </book>
 
-    <book id="b04" instock="no">
+    <book id="b04" instock="no" format="Paperback">
+        <cover>images/cover-b04.jpeg</cover>
         <title>The Rape of Sita</title>
         <author>Lindsey Collen</author>
+        <publisher>Ledikasyon pu Travayer</publisher>
         <genre>Fiction</genre>
         <language>English</language>
         <year>1993</year>
         <price currency="Rs">550</price>
     </book>
 
-    <book id="b05" instock="yes">
+    <book id="b05" instock="yes" format="Paperback">
+        <cover>images/cover-b05.jpeg</cover>
         <title>Toufann</title>
         <author>Dev Virahsawmy</author>
+        <publisher>Bukie Banane</publisher>
         <genre>Books in Kreol Morisien</genre>
         <language>Kreol Morisien</language>
         <year>1991</year>
         <price currency="Rs">300</price>
     </book>
 
-    <book id="b06" instock="yes">
+    <book id="b06" instock="yes" format="Paperback">
+        <cover>images/cover-b06.jpeg</cover>
         <title>Le Silence des Chagos</title>
         <author>Shenaz Patel</author>
+        <publisher>Éditions de l'Olivier</publisher>
         <genre>History of Mauritius and the Indian Ocean</genre>
         <language>French</language>
         <year>2005</year>
         <price currency="Rs">520</price>
     </book>
 
-    <book id="b07" instock="yes">
+    <book id="b07" instock="yes" format="Paperback">
+        <cover>images/cover-b07.jpeg</cover>
         <title>Lal Pasina</title>
         <author>Abhimanyu Unnuth</author>
+        <publisher>Rajkamal Prakashan</publisher>
         <genre>Mauritian Literature</genre>
         <language>Hindi</language>
         <year>1977</year>
         <price currency="Rs">400</price>
     </book>
 
-    <book id="b08" instock="no">
+    <book id="b08" instock="no" format="Paperback">
+        <cover>images/cover-b08.jpeg</cover>
         <title>Sens-Plastique</title>
         <author>Malcolm de Chazal</author>
+        <publisher>Gallimard</publisher>
         <genre>French Novels</genre>
         <language>French</language>
         <year>1948</year>
         <price currency="Rs">480</price>
     </book>
 
-    <book id="b09" instock="yes">
+    <book id="b09" instock="yes" format="Paperback">
+        <cover>images/cover-b09.jpeg</cover>
         <title>Cale d'étoiles - Coolitude</title>
         <author>Khal Torabully</author>
+        <publisher>Azalée Éditions</publisher>
         <genre>History of Mauritius and the Indian Ocean</genre>
         <language>French</language>
         <year>1992</year>
         <price currency="Rs">450</price>
     </book>
 
-    <book id="b10" instock="yes">
-        <title> The Diary of a Wimpy Kid Fight or Flight</title>
-        <author>Jeff Kinney</author>
-        <genre>Comedy</genre>
-        <language>English</language>
-        <year>2026</year>
-        <price currency="Rs">800</price>
+    <book id="b10" instock="yes" format="Illustrated">
+        <cover>images/cover-b10.jpeg</cover>
+        <title>Maurice: Cuisine et Traditions</title>
+        <author>Maryse de Senneville</author>
+        <publisher>Vizavi Éditions</publisher>
+        <genre>Mauritian Cookbooks</genre>
+        <language>French</language>
+        <year>2014</year>
+        <price currency="Rs">890</price>
     </book>
 
+    <book id="b11" instock="yes" format="Paperback">
+        <cover>images/cover-b11.jpeg</cover>
+        <title>A History of Mauritius</title>
+        <author>Matthew Smith</author>
+        <publisher>Cambridge University Press</publisher>
+        <genre>History of Mauritius and the Indian Ocean</genre>
+        <language>English</language>
+        <year>2015</year>
+        <price currency="Rs">950</price>
+    </book>
 
-    
+    <book id="b12" instock="yes" format="Hardcover">
+        <cover>images/cover-b12.jpeg</cover>
+        <title>The Dodo: Extinction and Resurrection</title>
+        <author>Julian P. Hume</author>
+        <publisher>Yale University Press</publisher>
+        <genre>History of Mauritius and the Indian Ocean</genre>
+        <language>English</language>
+        <year>2022</year>
+        <price currency="Rs">1250</price>
+    </book>
+
+    <book id="b13" instock="yes" format="Illustrated">
+        <cover>images/cover-b13.jpeg</cover>
+        <title>Ti-Frer ek Gran-Frer</title>
+        <author>Dev Virahsawmy</author>
+        <publisher>Ledikasyon pu Travayer</publisher>
+        <genre>Children's Books</genre>
+        <language>Kreol Morisien</language>
+        <year>1984</year>
+        <price currency="Rs">280</price>
+    </book>
+
+    <book id="b14" instock="yes" format="Paperback">
+        <cover>images/cover-b14.jpeg</cover>
+        <title>The Island of Dr. Moreau</title>
+        <author>H. G. Wells</author>
+        <publisher>Penguin Classics</publisher>
+        <genre>Fiction</genre>
+        <language>English</language>
+        <year>1896</year>
+        <price currency="Rs">420</price>
+    </book>
+
+    <book id="b15" instock="yes" format="Paperback">
+        <cover>images/cover-b15.jpeg</cover>
+        <title>Sea of Poppies</title>
+        <author>Amitav Ghosh</author>
+        <publisher>Farrar, Straus and Giroux</publisher>
+        <genre>History of Mauritius and the Indian Ocean</genre>
+        <language>English</language>
+        <year>2008</year>
+        <price currency="Rs">720</price>
+    </book>
+
+    <book id="b16" instock="yes" format="Paperback">
+        <cover>images/cover-b16.jpeg</cover>
+        <title>Mamzelle Nitouche &amp; Other Port Louis Tales</title>
+        <author>Marie-Thérèse Humbert</author>
+        <publisher>Éditions de l'Océan Indien</publisher>
+        <genre>Mauritian Literature</genre>
+        <language>French</language>
+        <year>1979</year>
+        <price currency="Rs">490</price>
+    </book>
+
+    <book id="b17" instock="yes" format="Paperback">
+        <cover>images/cover-b17.jpeg</cover>
+        <title>Mauritian Creole Made Easy</title>
+        <author>Kaviraj Ramano</author>
+        <publisher>Mauritius Printing Specialists</publisher>
+        <genre>Academic and School Textbooks</genre>
+        <language>English</language>
+        <year>2018</year>
+        <price currency="Rs">540</price>
+    </book>
+
+    <book id="b18" instock="no" format="Paperback">
+        <cover>images/cover-b18.jpeg</cover>
+        <title>L'Île aux fous</title>
+        <author>Jean-Marie Gustave Le Clézio</author>
+        <publisher>Gallimard</publisher>
+        <genre>French Novels</genre>
+        <language>French</language>
+        <year>1985</year>
+        <price currency="Rs">510</price>
+    </book>
 
 </bookshop>
