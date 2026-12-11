@@ -2,6 +2,10 @@
 <!-- books.dtd - Document Type Definition for Le Dodo Bookshop catalogue -->
 
 <!ELEMENT bookshop (book+)>
+
+<!--bookshop attributes-->
+<!--xmlns:xsi allows an optional namespace declaration. implied means optional-->
+<!--xsi:noNamespaceSchemaLocation="books.xsd"-->
 <!ATTLIST bookshop
     xmlns:xsi                     CDATA #IMPLIED
     xsi:noNamespaceSchemaLocation CDATA #IMPLIED
@@ -9,9 +13,11 @@
     location                      CDATA #REQUIRED
     tagline                       CDATA #IMPLIED>
 
-<!-- Each book must contain these child elements in this exact order -->
+<!--Each book must contain these child elements in this exact order-->
 <!ELEMENT book (cover, title, author, publisher, genre, language, year, price)>
 
+<!--attributes for each book-->
+<!--defaults yes and Paperback-->
 <!ATTLIST book
     id      ID                                #REQUIRED
     instock (yes|no)                          "yes"
@@ -26,5 +32,7 @@
 <!ELEMENT year      (#PCDATA)>
 <!ELEMENT price     (#PCDATA)>
 
+<!--attributes for price-->
+<!--default currency is Rs-->
 <!ATTLIST price
     currency CDATA "Rs">

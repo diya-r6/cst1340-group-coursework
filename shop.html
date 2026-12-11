@@ -31,11 +31,13 @@
 
     <main class="container">
 
+        <!--Creates section with navigation shortcuts. you click on a genre and it jumps to that part of the page-->
         <section class="book-page-card" id="filter-guide">
             <h2>Browse by Category &amp; Language</h2>
             <p>
                 Jump through the different genres that we offer
             </p>
+            <!--Buttons to internal links-->
             <div class="filter-links">
                 <a href="#all-books" class="btn-secondary">All Books (18)</a>
                 <a href="#sec-literature" class="btn-secondary">Mauritian Literature &amp; Novels</a>
@@ -49,6 +51,7 @@
             <h2>Complete Mauritian Book Storefront</h2>
 
             <h3 id="sec-literature">Mauritian Literature, Fiction &amp; French Novels</h3>
+            <!--table-wrap container around tables so large tables can scroll on small screens-->
             <div class="table-wrap">
                 <table>
                     <thead>
@@ -333,6 +336,7 @@
             </div>
         </section>
 
+        <!--Order Book section-->
         <section class="book-page-card" id="order-form-section">
             <h2>Place a Book Order / Basket Request</h2>
             <p>
@@ -343,10 +347,12 @@
                 <div class="field">
                     <label for="order-book">Choose a Book</label>
                     <select id="order-book" name="Book">
+                        <!--Shows title then the options under that title-->
                         <optgroup label="Literature, Fiction &amp; French Novels">
                             <option value="Paul et Virginie (Rs 350)">Paul et Virginie &mdash; Rs 350</option>
                             <option value="The Last Brother (Rs 650)">The Last Brother &mdash; Rs 650</option>
                             <option value="Eve de ses décombres (Rs 590)">Eve de ses décombres &mdash; Rs 590</option>
+                            <!--disabled is greyed out and cannot be selected-->
                             <option disabled>The Rape of Sita &mdash; Rs 550 (Sold Out)</option>
                             <option value="Lal Pasina (Rs 400)">Lal Pasina &mdash; Rs 400</option>
                             <option disabled>Sens-Plastique &mdash; Rs 480 (Sold Out)</option>

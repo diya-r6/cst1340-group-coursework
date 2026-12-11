@@ -2,11 +2,12 @@
 <!DOCTYPE bookshop SYSTEM "books.dtd">
 <?xml-stylesheet type="text/xsl" href="books.xsl"?>
 
+<!--root element + namespace declaration. allows validation against dtd and xsd -->
 <bookshop xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-          xsi:noNamespaceSchemaLocation="books.xsd"
-          name="Le Dodo Bookshop"
-          location="Caudan Waterfront, Port Louis, Mauritius"
-          tagline="Stories, History &amp; Voices of Mauritius">
+        xsi:noNamespaceSchemaLocation="books.xsd"
+        name="Le Dodo Bookshop"
+        location="Caudan Waterfront, Port Louis, Mauritius"
+        tagline="Stories, History &amp; Voices of Mauritius">
 
     <book id="b01" instock="yes" format="Paperback">
         <cover>images/cover-b01.jpeg</cover>

@@ -1,9 +1,18 @@
+<!--XML schema definition. defines structure and data types.-->
+<!--e.g specifies year must be a valid year or price must be a number.-->
+
 <?xml version="1.0" encoding="UTF-8"?>
+
+<!--Creates namespace prefix called xs + official namespace url-->
 <xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
 
+    <!--defines root XML element-->
     <xs:element name="bookshop">
+        <!--complexType means element contains child element + attributes. not just simple text-->
         <xs:complexType>
+            <!--means child elements must appear in specified order-->
             <xs:sequence>
+                <!--defines a book element unlimited number-->
                 <xs:element name="book" maxOccurs="unbounded">
                     <xs:complexType>
                         <xs:sequence>
@@ -16,7 +25,9 @@
                             <xs:element name="year" type="xs:gYear"/>
                             <xs:element name="price">
                                 <xs:complexType>
+                                    <!--element contains text but also has attributes-->
                                     <xs:simpleContent>
+                                        <!--must be a decimal number-->
                                         <xs:extension base="xs:decimal">
                                             <xs:attribute name="currency" type="xs:string" use="required"/>
                                         </xs:extension>
@@ -26,7 +37,9 @@
                         </xs:sequence>
                         <xs:attribute name="id" type="xs:ID" use="required"/>
                         <xs:attribute name="instock" use="required">
+                            <!--Creates a custom datatype-->
                             <xs:simpleType>
+                                <!--restriction- instock is a string but only certain values are allowed - yes or no-->
                                 <xs:restriction base="xs:string">
                                     <xs:enumeration value="yes"/>
                                     <xs:enumeration value="no"/>

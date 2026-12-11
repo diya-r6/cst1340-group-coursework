@@ -5,13 +5,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Account - Le Dodo Bookshop</title>
+    <!--External CSS - Links to the css file and applies the styling rules-->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body class="caudan-page">
 
+    <!--Creates the top area of the website (header)-->
     <header class="site-header">
+        <!--Header content wrapper - a container used to organise everything inside the header-->
         <div class="header-inner">
+            <!--Groups together the logo, bookshop name and tagline-->
             <div class="brand-group">
                 <img src="images/logo.jpeg" alt="Le Dodo Bookshop Logo" class="site-logo">
                 <div>
@@ -19,37 +23,48 @@
                     <p class="tagline">Customer Account &amp; Membership Details</p>
                 </div>
             </div>
+            <!--Navigation menu - defines navigation links-->
             <nav class="main-nav">
                 <a href="index.html">Home</a>
                 <a href="shop.html">Shop</a>
                 <a href="books.xml">Books Table</a>
+                <!--Links to current page - active highlights current page e.g bolder text-->
                 <a href="account.html" class="active">Account</a>
             </nav>
         </div>
     </header>
 
+    <!--Main content area - two column area-->
     <main class="container account-grid">
 
+        <!--Left column-->
         <section class="book-page-card">
             <h2>Create an Account</h2>
             <p>Register your reader details for Le Dodo Bookshop orders and updates.</p>
 
+            <!--Registration form-->
+            <!--Sends form data in the message body. unlike GET, the data is not appended to the URL. POST is preferred for passwords, forms etc-->
             <form action="coming-soon.html" method="get" class="stacked-form">
+                <!--Full Name field-->
+                <!--for="reg-name" matches id="reg-name". When the user clicks 'Full Name', the cursor moves into that box-->
                 <div class="field">
                     <label for="reg-name">Full Name</label>
                     <input type="text" id="reg-name" name="Full_Name" required placeholder="Your full name">
                 </div>
 
+                <!--Email field-->
                 <div class="field">
                     <label for="reg-email">Email Address</label>
                     <input type="email" id="reg-email" name="Email" required placeholder="you@example.com">
                 </div>
 
+                <!--Password field-->
                 <div class="field">
                     <label for="reg-password">Password</label>
                     <input type="password" id="reg-password" required minlength="6" placeholder="Create a password">
                 </div>
 
+                <!--Region dropdown-->
                 <div class="field">
                     <label for="reg-region">Region in Mauritius</label>
                     <select id="reg-region" name="Region">
@@ -66,6 +81,7 @@
                     </select>
                 </div>
 
+                <!--Preferred language dropdown-->
                 <div class="field">
                     <label for="reg-lang">Preferred Language</label>
                     <select id="reg-lang" name="Preferred_Language">
@@ -77,49 +93,60 @@
                     </select>
                 </div>
 
+                <!--Submit button-->
                 <button type="submit" class="btn-primary">Create Account</button>
             </form>
         </section>
 
+        <!--Second column-->
         <section class="book-page-card">
             <h2>Existing Reader Sign-In</h2>
             <p>Sign in to view your bookshop profile and order information.</p>
 
+            <!--action="#" no real login happens. stays on the same page. placeholder-->
+            <!--get - the data is attached to the url-->
             <form action="coming-soon.html" method="get" class="stacked-form">
+                <!--Login email field-->
                 <div class="field">
                     <label for="login-email">Email Address</label>
                     <input type="email" id="login-email" name="login_email" required placeholder="you@example.com">
                 </div>
 
+                <!--Login password field-->
                 <div class="field">
                     <label for="login-password">Password</label>
                     <input type="password" id="login-password" required placeholder="Enter password">
                 </div>
 
+                <!--Login button-->
                 <button type="submit" class="btn-secondary">Sign In</button>
             </form>
 
+            <!--Container for contact info-->
             <div class="contact-box">
                 <h3>Official Bookshop Channels</h3>
                 <p>
-                    Email: le.dodo.bookshop@gmail.com<br>
-                    Facebook: <a href="https://www.facebook.com/share/19uUe2dSv2/" target="_blank" rel="noopener">Le
-                        Dodo Bookshop on Facebook</a><br>
-                    Instagram: <a href="https://www.instagram.com/le.dodo.bookshop?knvt=MTlmcDRtdnVzbjI0Ng=="
-                        target="_blank" rel="noopener">@le.dodo.bookshop</a>
+                    Gmail: <a href="mailto:ledodobooks.mu@gmail.com">ledodobooks.mu@gmail.com</a><br>
+                    <!--target="blank" opens in a new tab. rel="noopener"stops the newly opened page from controlling the original page-->
+                    <a href="https://www.facebook.com/share/19uUe2dSv2/" target="_blank" rel="noopener">Facebook</a> |
+                    <a href="https://www.instagram.com/le.dodo.bookshop?knvt=MTlmcDRtdnVzbjI0Ng==" target="_blank"
+                        rel="noopener">Instagram</a>
                 </p>
             </div>
         </section>
 
     </main>
 
+    <!--Website footer-->
     <footer class="site-footer">
         <div class="footer-grid">
+            <!--First column-->
             <div>
                 <h3>Le Dodo Bookshop</h3>
                 <p>Caudan Waterfront, Port Louis, Mauritius</p>
                 <p>CST1340 Group Coursework by Diya, Adiyen, Bhumika and Shrishti</p>
             </div>
+            <!--Second column-->
             <div>
                 <h3>Connect With Us</h3>
                 <p>
