@@ -122,7 +122,7 @@
                         <p>
                             <a href="https://www.facebook.com/share/19uUe2dSv2/" target="_blank" rel="noopener">Facebook</a> |
                             <a href="https://www.instagram.com/le.dodo.bookshop?knvt=MTlmcDRtdnVzbjI0Ng==" target="_blank" rel="noopener">Instagram</a> |
-                            Email: le.dodo.bookshop@gmail.com
+                            Email: <a href="mailto:le.dodo.bookshop@gmail.com">le.dodo.bookshop@gmail.com</a>
                         </p>
                     </div>
                 </div>

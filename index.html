@@ -5,7 +5,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Le Dodo Bookshop - Home</title>
+
+    <!--Embedded CSS-->
+    <style>
+    .embedded-demo {
+    color: #1f4e5f;
+    font-weight: bold;
+    }
+    </style>
+
     <link rel="stylesheet" href="style.css">
+
 </head>
 
 <body class="caudan-page">
@@ -28,14 +38,18 @@
         </div>
     </header>
 
-    <!--Hero banner for shop-->
+    <!--Hero banner for shop including video-->
     <section class="hero-banner">
         <div class="hero-overlay">
-            <img src="images/hero-caudan-books.jpeg" alt="Caudan Waterfront and Mauritian books illustration"
-                class="hero-feature-img">
+            <video width="100%" controls>
+                <source src="videos/ledodo-bookshop.mp4" type="video/mp4">
+                <!--Message to be displayed if video fails-->
+                Your browser does not support HTML5 video.
+            </video>
             <div class="hero-copy">
                 <h2>Books On &amp; About Mauritius</h2>
-                <p>
+                <!--This paragraph demonstrates embedded css-->
+                <p class="embedded-demo">
                     Inspired by the welcoming storefront layout of Port Louis bookshops, Le Dodo Bookshop
                     focuses exclusively on books about Mauritius - in English, French, Kreol Morisien,
                     Hindi, and other languages, from local and international publishers.
@@ -115,6 +129,21 @@
                 world that tell the story of Mauritius.
             </p>
 
+            <!--Google Maps location embedded-->
+            <h3>Find Us at Caudan Waterfront</h3>
+            <div class=""map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4486.625371380825!2d57.4955140759438!3d-20.160862981280232!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x217c504941d60159%3A0xd110802056e8e252!2sCaudan%20Waterfront!5e1!3m2!1sen!2smu!4v1796992558072!5m2!1sen!2smu" 
+                    width="100%" 
+                    height="350" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="strict-origin-when-cross-origin">
+                </iframe>
+            </div>
+            
+
             <h3>Main Genres</h3>
             <ul class="genre-list">
                 <li>Mauritian Literature</li>
@@ -183,15 +212,14 @@
                 <address>
                     Le Dodo Bookshop<br>
                     Caudan Waterfront, Port Louis, Mauritius<br>
-                    Phone: +230 212 3456<br>
-                    Email: le.dodo.bookshop@gmail.com
+                    Phone: <a href="tel:+2302123456">+230 212 3456</a><br>
+                    Email: <a href="mailto:le.dodo.bookshop@gmail.com">le.dodo.bookshop@gmail.com</a>
                 </address>
                 <p class="social-links">
                     <a href="https://www.facebook.com/share/19uUe2dSv2/" target="_blank" rel="noopener">Facebook</a>
                     &bull;
                     <a href="https://www.instagram.com/le.dodo.bookshop?knvt=MTlmcDRtdnVzbjI0Ng==" target="_blank"
-                        rel="noopener">Instagram</a> &bull;
-                    Email: le.dodo.bookshop@gmail.com
+                        rel="noopener">Instagram</a> 
                 </p>
             </div>
         </section>
@@ -201,9 +229,10 @@
     <footer class="site-footer">
         <div class="footer-grid">
             <div>
-                <h3>Le Dodo Bookshop</h3>
-                <p>&copy; 2026 Le Dodo Bookshop, Port Louis, Mauritius</p>
-                <p>CST1340 Group Coursework by Diya, Adiyen, Bhumika and Shrishti</p>
+                <!--Inline CSS-->
+                <h3 style="letter-spacing: 2px;">Le Dodo Bookshop</h3>
+                <p style="font-style: italic;">&copy; 2026 Le Dodo Bookshop, Port Louis, Mauritius</p>
+                <p style="font-style: italic;">CST1340 Group Coursework by Diya, Adiyen, Bhumika and Shrishti</p>
             </div>
             <div>
                 <h3>Pages &amp; Socials</h3>
@@ -217,7 +246,7 @@
                     <a href="https://www.facebook.com/share/19uUe2dSv2/" target="_blank" rel="noopener">Facebook</a> |
                     <a href="https://www.instagram.com/le.dodo.bookshop?knvt=MTlmcDRtdnVzbjI0Ng==" target="_blank"
                         rel="noopener">Instagram</a> |
-                    Email: le.dodo.bookshop@gmail.com
+                    Email: <a href="mailto:le.dodo.bookshop@gmail.com">le.dodo.bookshop@gmail.com</a>
                 </p>
             </div>
         </div>

@@ -179,6 +179,13 @@ body.caudan-page {
     padding: 0 20px;
 }
 
+.map-container {
+    margin: 20px 0;
+    border: 1px solid var(--border-line);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
 /* Perks Strip */
 .perks-strip {
     display: grid;
