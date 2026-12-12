@@ -1,7 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <!--XML schema definition. defines structure and data types.-->
 <!--e.g specifies year must be a valid year or price must be a number.-->
-
-<?xml version="1.0" encoding="UTF-8"?>
 
 <!--Creates namespace prefix called xs + official namespace url-->
 <xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">

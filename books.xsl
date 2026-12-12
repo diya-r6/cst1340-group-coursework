@@ -5,7 +5,7 @@
     <!--Generates an html5-compatible document-->
     <xsl:output method="html" encoding="UTF-8" doctype-system="about:legacy-compat"/>
 
-    !--Starts processing at the root of the XML document-->
+    <!--Starts processing at the root of the XML document-->
     <xsl:template match="/">
         <html lang="en">
         <head>
